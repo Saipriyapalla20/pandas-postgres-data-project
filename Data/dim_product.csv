@@ -1,0 +1,31 @@
+product_key,product_id,product_name,category,subcategory,brand,unit_cost
+1,P0001,Apex Outdoor Item 01,Sports,Outdoor,Apex,169.25
+2,P0002,Acme Kitchen Item 02,Home,Kitchen,Acme,58.24
+3,P0003,Acme Fitness Item 03,Sports,Fitness,Acme,96.84
+4,P0004,Evergreen Cleaning Item 04,Home,Cleaning,Evergreen,20.86
+5,P0005,Apex Pantry Item 05,Grocery,Pantry,Apex,108.67
+6,P0006,Zenith Snacks Item 06,Grocery,Snacks,Zenith,124.05
+7,P0007,Nova Accessories Item 07,Electronics,Accessories,Nova,171.05
+8,P0008,Nova Personal Care Item 08,Health,Personal Care,Nova,72.45
+9,P0009,Nova Kitchen Item 09,Home,Kitchen,Nova,124.74
+10,P0010,Apex First Aid Item 10,Health,First Aid,Apex,91.66
+11,P0011,Acme Beverages Item 11,Grocery,Beverages,Acme,50.29
+12,P0012,Evergreen Personal Care Item 12,Health,Personal Care,Evergreen,96.01
+13,P0013,Pulse Decor Item 13,Home,Decor,Pulse,174.68
+14,P0014,Nova Decor Item 14,Home,Decor,Nova,161.59
+15,P0015,Evergreen Vitamins Item 15,Health,Vitamins,Evergreen,61.93
+16,P0016,Pulse Outdoor Item 16,Sports,Outdoor,Pulse,107.68
+17,P0017,Acme Phones Item 17,Electronics,Phones,Acme,56.85
+18,P0018,Acme Fitness Item 18,Sports,Fitness,Acme,177.71
+19,P0019,Zenith Accessories Item 19,Electronics,Accessories,Zenith,39.8
+20,P0020,Acme Pantry Item 20,Grocery,Pantry,Acme,111.04
+21,P0021,Nova Cleaning Item 21,Home,Cleaning,Nova,25.28
+22,P0022,Acme Laptops Item 22,Electronics,Laptops,Acme,16.12
+23,P0023,Apex Team Sports Item 23,Sports,Team Sports,Apex,116.57
+24,P0024,Acme Pantry Item 24,Grocery,Pantry,Acme,72.01
+25,P0025,Pulse Snacks Item 25,Grocery,Snacks,Pulse,103.22
+26,P0026,Nova Snacks Item 26,Grocery,Snacks,Nova,9.45
+27,P0027,Acme Team Sports Item 27,Sports,Team Sports,Acme,60.01
+28,P0028,Pulse Personal Care Item 28,Health,Personal Care,Pulse,48.63
+29,P0029,Zenith Team Sports Item 29,Sports,Team Sports,Zenith,40.54
+30,P0030,Zenith Team Sports Item 30,Sports,Team Sports,Zenith,126.59

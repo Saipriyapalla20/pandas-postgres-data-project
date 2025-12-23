@@ -1,0 +1,17 @@
+customer_id,first_name,last_name,first_order_date,second_order_date,days_between
+C00002,Quinn,Lopez,2025-03-14,2025-03-23,9
+C00003,Avery,Smith,2025-01-02,2025-01-28,26
+C00004,Jamie,Williams,2025-01-27,2025-02-17,21
+C00007,Avery,Johnson,2025-03-05,2025-03-09,4
+C00012,Hayden,Thomas,2025-02-21,2025-03-12,19
+C00019,Taylor,Jackson,2025-02-26,2025-03-21,23
+C00020,Kendall,Hernandez,2025-01-07,2025-01-20,13
+C00021,Kendall,Williams,2025-01-29,2025-02-01,3
+C00028,Morgan,Williams,2025-02-12,2025-03-02,18
+C00031,Alex,Williams,2025-02-11,2025-03-04,21
+C00033,Jordan,Martinez,2025-01-11,2025-01-15,4
+C00034,Jamie,Hernandez,2025-01-10,2025-02-09,30
+C00044,Casey,Rodriguez,2025-03-01,2025-03-15,14
+C00045,Jordan,Thomas,2025-03-03,2025-03-24,21
+C00048,Casey,Anderson,2025-01-13,2025-01-18,5
+C00050,Morgan,Smith,2025-01-12,2025-01-26,14

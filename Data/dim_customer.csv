@@ -1,0 +1,51 @@
+customer_key,customer_id,first_name,last_name,gender,age,city,state,segment
+1,C00001,Jordan,Martinez,M,45,Phoenix,AZ,Small Business
+2,C00002,Quinn,Lopez,F,28,Los Angeles,CA,Small Business
+3,C00003,Avery,Smith,M,69,New York,NY,Consumer
+4,C00004,Jamie,Williams,M,44,Denver,CO,Consumer
+5,C00005,Casey,Smith,M,41,Dallas,TX,Home Office
+6,C00006,Jamie,Martin,M,69,New York,NY,Small Business
+7,C00007,Avery,Johnson,M,66,Dallas,TX,Small Business
+8,C00008,Rowan,Taylor,F,40,Chicago,IL,Consumer
+9,C00009,Alex,Smith,F,70,Dallas,TX,Small Business
+10,C00010,Riley,Brown,F,34,Denver,CO,Home Office
+11,C00011,Riley,Jones,X,39,Los Angeles,CA,Home Office
+12,C00012,Hayden,Thomas,M,23,New York,NY,Small Business
+13,C00013,Taylor,Martin,M,20,Los Angeles,CA,Home Office
+14,C00014,Finley,Martin,M,50,Denver,CO,Small Business
+15,C00015,Avery,Moore,M,45,Boston,MA,Consumer
+16,C00016,Emerson,Martinez,M,33,Dallas,TX,Corporate
+17,C00017,Hayden,Martin,M,65,New York,NY,Corporate
+18,C00018,Quinn,Jones,F,26,Seattle,WA,Consumer
+19,C00019,Taylor,Jackson,F,50,Dallas,TX,Small Business
+20,C00020,Kendall,Hernandez,M,55,New York,NY,Small Business
+21,C00021,Kendall,Williams,F,46,Phoenix,AZ,Corporate
+22,C00022,Reese,Moore,F,33,Chicago,IL,Consumer
+23,C00023,Jamie,Brown,M,31,New York,NY,Consumer
+24,C00024,Hayden,Martin,F,24,Boston,MA,Home Office
+25,C00025,Rowan,Smith,F,39,Dallas,TX,Corporate
+26,C00026,Riley,Garcia,F,44,Dallas,TX,Home Office
+27,C00027,Jordan,Smith,M,65,New York,NY,Home Office
+28,C00028,Morgan,Williams,M,61,New York,NY,Small Business
+29,C00029,Reese,Garcia,F,54,Dallas,TX,Small Business
+30,C00030,Rowan,Wilson,F,50,Seattle,WA,Small Business
+31,C00031,Alex,Williams,F,48,Chicago,IL,Corporate
+32,C00032,Taylor,Davis,M,64,Boston,MA,Corporate
+33,C00033,Jordan,Martinez,M,57,Chicago,IL,Consumer
+34,C00034,Jamie,Hernandez,M,46,Miami,FL,Corporate
+35,C00035,Taylor,Moore,F,24,Phoenix,AZ,Consumer
+36,C00036,Morgan,Gonzalez,F,63,Los Angeles,CA,Small Business
+37,C00037,Reese,Lopez,M,45,Dallas,TX,Corporate
+38,C00038,Jordan,Jackson,M,39,Phoenix,AZ,Corporate
+39,C00039,Rowan,Martin,F,60,Atlanta,GA,Small Business
+40,C00040,Casey,Smith,F,61,Boston,MA,Small Business
+41,C00041,Casey,Miller,F,49,Los Angeles,CA,Small Business
+42,C00042,Skyler,Williams,M,33,Denver,CO,Consumer
+43,C00043,Emerson,Martinez,F,36,Dallas,TX,Small Business
+44,C00044,Casey,Rodriguez,M,18,Seattle,WA,Home Office
+45,C00045,Jordan,Thomas,F,70,Phoenix,AZ,Consumer
+46,C00046,Hayden,Miller,F,20,Seattle,WA,Small Business
+47,C00047,Hayden,Jackson,M,46,Seattle,WA,Corporate
+48,C00048,Casey,Anderson,M,69,New York,NY,Consumer
+49,C00049,Quinn,Thomas,F,38,Atlanta,GA,Home Office
+50,C00050,Morgan,Smith,M,27,Seattle,WA,Corporate

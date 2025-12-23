@@ -1,0 +1,11 @@
+store_key,store_id,store_name,city,state,region,store_type
+1,S001,Store 001 - New York,New York,NY,South,Express
+2,S002,Store 002 - Chicago,Chicago,IL,Northeast,Online Pickup
+3,S003,Store 003 - Dallas,Dallas,TX,South,Express
+4,S004,Store 004 - Los Angeles,Los Angeles,CA,Northeast,Retail
+5,S005,Store 005 - Seattle,Seattle,WA,South,Outlet
+6,S006,Store 006 - Miami,Miami,FL,South,Online Pickup
+7,S007,Store 007 - Denver,Denver,CO,South,Online Pickup
+8,S008,Store 008 - Boston,Boston,MA,West,Retail
+9,S009,Store 009 - Phoenix,Phoenix,AZ,West,Express
+10,S010,Store 010 - Atlanta,Atlanta,GA,West,Online Pickup
